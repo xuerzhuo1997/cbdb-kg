@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# 数据(不随仓库发布,见 README)
+data/
+原data/
+
+# 第三方/参考项目(有独立仓库,不纳入本项目)
+Sivia/
+Sivia-main/
+Sivia-main.zip
+
+# 大文件(接近 GitHub 单文件限制,已排除)
+CBDB-KG_Overview.pptx
+
+# IDE
+.idea/
+.vscode/
+
+# 临时文件
+*.tmp
+*.log
+*.bak
+
+# 系统
+.DS_Store
+Thumbs.db

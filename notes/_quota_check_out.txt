@@ -1,0 +1,55 @@
+﻿eligible(person_dy)= 30141
+no_dynasty= 258
+social_neighbors= 30399
+hamilton denom should be 30141
+sum quota.eligible (only q>0 dynasties)= 29995 sum quota= 1200
+elig - sum_quota_eligible (0-seat dynasties leftover)= 146
+
+=== paper_guess_no_minguo ===
+major eligible 29584 quota 1181
+rest eligible 411 quota 19
+鏈濋矞 {'dynasty': '鏈濋矞', 'eligible': 518, 'quota': 21, 'share': 0.0172, 'top': ['鏉庢粔', '鎴愭祽', '閲戦暱鐢?, '瀹嬫椂鐑?, '閲戝畻鐩?]}
+if 鍏朵粬=鏈濋矞 only, table_sum = majors_without_korea + 518 = 29584
+
+=== with_minguo_no_korea ===
+major eligible 29272 quota 1168
+rest eligible 723 quota 32
+鏈濋矞 {'dynasty': '鏈濋矞', 'eligible': 518, 'quota': 21, 'share': 0.0172, 'top': ['鏉庢粔', '鎴愭祽', '閲戦暱鐢?, '瀹嬫椂鐑?, '閲戝畻鐩?]}
+if 鍏朵粬=鏈濋矞 only, table_sum = majors_without_korea + 518 = 29790
+
+=== code_major_6 ===
+major eligible 29110 quota 1160
+rest eligible 885 quota 40
+鏈濋矞 {'dynasty': '鏈濋矞', 'eligible': 518, 'quota': 21, 'share': 0.0172, 'top': ['鏉庢粔', '鎴愭祽', '閲戦暱鐢?, '瀹嬫椂鐑?, '閲戝畻鐩?]}
+if 鍏朵粬=鏈濋矞 only, table_sum = majors_without_korea + 518 = 29628
+
+ALL quota rows:
+  瀹? eligible=8816 quota=351 share=0.2925
+  鏄? eligible=6826 quota=272 share=0.2265
+  鍞? eligible=5766 quota=230 share=0.1913
+  娓? eligible=5366 quota=214 share=0.178
+  鍏? eligible=2130 quota=85 share=0.0707
+  鏈濋矞: eligible=518 quota=21 share=0.0172
+  涓崕姘戝浗: eligible=206 quota=8 share=0.0068
+  闊╁浗: eligible=86 quota=4 share=0.0029
+  浜斾唬: eligible=61 quota=3 share=0.002
+  闅? eligible=52 quota=2 share=0.0017
+  楂樹附: eligible=33 quota=1 share=0.0011
+  閲? eligible=28 quota=1 share=0.0009
+  鍗楀攼: eligible=25 quota=1 share=0.0008
+  鍚?鏉?: eligible=15 quota=1 share=0.0005
+  涓夊浗榄? eligible=14 quota=1 share=0.0005
+  绉︽眽: eligible=11 quota=1 share=0.0004
+  闂藉浗: eligible=11 quota=1 share=0.0004
+  鍛? eligible=11 quota=1 share=0.0004
+  涓夊浗: eligible=10 quota=1 share=0.0003
+  杈? eligible=10 quota=1 share=0.0003
+
+Song eligible 8816 quota 351 share 0.2925
+  song seats if denom person_dy=30141: 350.9903 -> round? floor=350
+  song seats if denom sum_q>0=29995: 352.6988 -> round? floor=352
+  song seats if denom 30141-258=29883: 354.0207 -> round? floor=354
+  song seats if denom table3_sum=29628: 357.0676 -> round? floor=357
+  song seats if denom 29883: 354.0207 -> round? floor=354
+recomputed from quota-rows only: song 353 vs recorded 351
+NOTE: hamilton in code uses FULL person_dy counts; quota JSON omits 0-seat dynasties.
