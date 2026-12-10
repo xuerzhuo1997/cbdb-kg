@@ -1,0 +1,999 @@
+{
+  "eligible": 30141,
+  "no_dynasty": 258,
+  "core": 1200,
+  "triples": 19118,
+  "jiaowang_cap": 11,
+  "base_before_jiaowang": 11142,
+  "entities": 6475,
+  "relation_counts": {
+    "活跃于": 1200,
+    "籍贯": 1103,
+    "任职": 4125,
+    "参与": 1340,
+    "创作": 1468,
+    "亲属": 219,
+    "同僚": 50,
+    "师从": 616,
+    "隶属于": 1361,
+    "交往": 5729,
+    "属于": 1903,
+    "发生于": 4
+  },
+  "entity_counts": {
+    "人物": 1200,
+    "地理地点": 1395,
+    "著作": 1454,
+    "职官": 1342,
+    "时间": 933,
+    "制度术语": 121,
+    "组织机构": 26,
+    "历史事件": 4
+  },
+  "components": 80,
+  "largest_component": 1098,
+  "dynasty_components": {
+    "宋": {
+      "people": 351,
+      "components": 19,
+      "largest": 331
+    },
+    "五代": {
+      "people": 3,
+      "components": 3,
+      "largest": 1
+    },
+    "清": {
+      "people": 214,
+      "components": 33,
+      "largest": 180
+    },
+    "唐": {
+      "people": 230,
+      "components": 3,
+      "largest": 228
+    },
+    "元": {
+      "people": 85,
+      "components": 5,
+      "largest": 81
+    },
+    "中华民国": {
+      "people": 8,
+      "components": 1,
+      "largest": 8
+    },
+    "明": {
+      "people": 272,
+      "components": 9,
+      "largest": 263
+    },
+    "南唐": {
+      "people": 1,
+      "components": 1,
+      "largest": 1
+    },
+    "金": {
+      "people": 1,
+      "components": 1,
+      "largest": 1
+    },
+    "三国魏": {
+      "people": 1,
+      "components": 1,
+      "largest": 1
+    },
+    "秦汉": {
+      "people": 1,
+      "components": 1,
+      "largest": 1
+    },
+    "三国": {
+      "people": 1,
+      "components": 1,
+      "largest": 1
+    },
+    "隋": {
+      "people": 2,
+      "components": 1,
+      "largest": 2
+    },
+    "吴(杨)": {
+      "people": 1,
+      "components": 1,
+      "largest": 1
+    },
+    "高丽": {
+      "people": 1,
+      "components": 1,
+      "largest": 1
+    },
+    "朝鲜": {
+      "people": 21,
+      "components": 6,
+      "largest": 7
+    },
+    "韩国": {
+      "people": 4,
+      "components": 4,
+      "largest": 1
+    },
+    "闽国": {
+      "people": 1,
+      "components": 1,
+      "largest": 1
+    },
+    "周": {
+      "people": 1,
+      "components": 1,
+      "largest": 1
+    },
+    "辽": {
+      "people": 1,
+      "components": 1,
+      "largest": 1
+    }
+  },
+  "quota": [
+    {
+      "dynasty": "宋",
+      "eligible": 8816,
+      "quota": 351,
+      "share": 0.2925,
+      "top": [
+        "朱熹",
+        "吕祖谦",
+        "苏轼",
+        "陆九渊",
+        "王安石"
+      ]
+    },
+    {
+      "dynasty": "明",
+      "eligible": 6826,
+      "quota": 272,
+      "share": 0.2265,
+      "top": [
+        "王守仁",
+        "申时行",
+        "吕柟",
+        "袁宏道",
+        "宋濂"
+      ]
+    },
+    {
+      "dynasty": "唐",
+      "eligible": 5766,
+      "quota": 230,
+      "share": 0.1913,
+      "top": [
+        "白居易",
+        "杜甫",
+        "李白",
+        "刘禹锡",
+        "释皎然"
+      ]
+    },
+    {
+      "dynasty": "清",
+      "eligible": 5366,
+      "quota": 214,
+      "share": 0.178,
+      "top": [
+        "纪昀",
+        "黄宗羲",
+        "钱大昕",
+        "胡家玉",
+        "陆陇其"
+      ]
+    },
+    {
+      "dynasty": "元",
+      "eligible": 2130,
+      "quota": 85,
+      "share": 0.0707,
+      "top": [
+        "许谦",
+        "赵孟𫖯",
+        "王恽",
+        "吴澄",
+        "方回"
+      ]
+    },
+    {
+      "dynasty": "朝鲜",
+      "eligible": 518,
+      "quota": 21,
+      "share": 0.0172,
+      "top": [
+        "李滉",
+        "成浑",
+        "金长生",
+        "宋时烈",
+        "金宗直"
+      ]
+    },
+    {
+      "dynasty": "中华民国",
+      "eligible": 206,
+      "quota": 8,
+      "share": 0.0068,
+      "top": [
+        "梁士诒",
+        "康有为",
+        "何藻翔",
+        "吴庆坻",
+        "温肃"
+      ]
+    },
+    {
+      "dynasty": "韩国",
+      "eligible": 86,
+      "quota": 4,
+      "share": 0.0029,
+      "top": [
+        "南彦经",
+        "安裕",
+        "朱溪君",
+        "李希孟",
+        "金之白"
+      ]
+    },
+    {
+      "dynasty": "五代",
+      "eligible": 61,
+      "quota": 3,
+      "share": 0.002,
+      "top": [
+        "荆浩",
+        "释藏休",
+        "王仁裕",
+        "释道元",
+        "释守𬤇"
+      ]
+    },
+    {
+      "dynasty": "隋",
+      "eligible": 52,
+      "quota": 2,
+      "share": 0.0017,
+      "top": [
+        "王通",
+        "刘黑闼",
+        "萧铣",
+        "刘武周",
+        "欧阳询"
+      ]
+    },
+    {
+      "dynasty": "南唐",
+      "eligible": 25,
+      "quota": 1,
+      "share": 0.0008,
+      "top": [
+        "徐铉",
+        "李中",
+        "宋齐丘",
+        "徐锴",
+        "高越"
+      ]
+    },
+    {
+      "dynasty": "金",
+      "eligible": 28,
+      "quota": 1,
+      "share": 0.0009,
+      "top": [
+        "元好问",
+        "李杲",
+        "张元素",
+        "刘瞻",
+        "李成"
+      ]
+    },
+    {
+      "dynasty": "三国魏",
+      "eligible": 14,
+      "quota": 1,
+      "share": 0.0005,
+      "top": [
+        "曹植",
+        "曹丕",
+        "司马孚",
+        "阮瑀",
+        "丁仪"
+      ]
+    },
+    {
+      "dynasty": "秦汉",
+      "eligible": 11,
+      "quota": 1,
+      "share": 0.0004,
+      "top": [
+        "许慎",
+        "孟生",
+        "尹珍",
+        "李喜",
+        "伏生"
+      ]
+    },
+    {
+      "dynasty": "三国",
+      "eligible": 10,
+      "quota": 1,
+      "share": 0.0003,
+      "top": [
+        "嵇康",
+        "孙登",
+        "任安",
+        "公孙崇",
+        "张辽叔"
+      ]
+    },
+    {
+      "dynasty": "吴(杨)",
+      "eligible": 15,
+      "quota": 1,
+      "share": 0.0005,
+      "top": [
+        "赵嘏",
+        "章孝标",
+        "周墀",
+        "郑薰",
+        "唐扶"
+      ]
+    },
+    {
+      "dynasty": "高丽",
+      "eligible": 33,
+      "quota": 1,
+      "share": 0.0011,
+      "top": [
+        "郑梦周",
+        "李穑",
+        "权近",
+        "白颐正",
+        "吉再"
+      ]
+    },
+    {
+      "dynasty": "闽国",
+      "eligible": 11,
+      "quota": 1,
+      "share": 0.0004,
+      "top": [
+        "王审知",
+        "王潮",
+        "陈金凤",
+        "刘乙",
+        "杨式"
+      ]
+    },
+    {
+      "dynasty": "周",
+      "eligible": 11,
+      "quota": 1,
+      "share": 0.0004,
+      "top": [
+        "邵升",
+        "东方虬",
+        "权龙襄",
+        "牛希济",
+        "陈嘉言"
+      ]
+    },
+    {
+      "dynasty": "辽",
+      "eligible": 10,
+      "quota": 1,
+      "share": 0.0003,
+      "top": [
+        "耶律曷鲁",
+        "耶律阿保机",
+        "萧思温",
+        "耶律贤",
+        "萧干"
+      ]
+    }
+  ],
+  "top_global": [
+    {
+      "id": "P3257",
+      "name": "朱熹",
+      "dynasty": "宋",
+      "degree": 868,
+      "score": 2586,
+      "in_core": true,
+      "dynasty_rank": 1
+    },
+    {
+      "id": "P7055",
+      "name": "吕祖谦",
+      "dynasty": "宋",
+      "degree": 229,
+      "score": 723,
+      "in_core": true,
+      "dynasty_rank": 2
+    },
+    {
+      "id": "P3767",
+      "name": "苏轼",
+      "dynasty": "宋",
+      "degree": 353,
+      "score": 508,
+      "in_core": true,
+      "dynasty_rank": 3
+    },
+    {
+      "id": "P3632",
+      "name": "陆九渊",
+      "dynasty": "宋",
+      "degree": 139,
+      "score": 375,
+      "in_core": true,
+      "dynasty_rank": 4
+    },
+    {
+      "id": "P1762",
+      "name": "王安石",
+      "dynasty": "宋",
+      "degree": 236,
+      "score": 358,
+      "in_core": true,
+      "dynasty_rank": 5
+    },
+    {
+      "id": "P30374",
+      "name": "王守仁",
+      "dynasty": "明",
+      "degree": 150,
+      "score": 356,
+      "in_core": true,
+      "dynasty_rank": 1
+    },
+    {
+      "id": "P32227",
+      "name": "白居易",
+      "dynasty": "唐",
+      "degree": 306,
+      "score": 314,
+      "in_core": true,
+      "dynasty_rank": 1
+    },
+    {
+      "id": "P7164",
+      "name": "张栻",
+      "dynasty": "宋",
+      "degree": 119,
+      "score": 286,
+      "in_core": true,
+      "dynasty_rank": 6
+    },
+    {
+      "id": "P7111",
+      "name": "黄庭坚",
+      "dynasty": "宋",
+      "degree": 177,
+      "score": 266,
+      "in_core": true,
+      "dynasty_rank": 7
+    },
+    {
+      "id": "P1384",
+      "name": "欧阳修",
+      "dynasty": "宋",
+      "degree": 215,
+      "score": 259,
+      "in_core": true,
+      "dynasty_rank": 8
+    },
+    {
+      "id": "P8008",
+      "name": "秦桧",
+      "dynasty": "宋",
+      "degree": 245,
+      "score": 253,
+      "in_core": true,
+      "dynasty_rank": 9
+    },
+    {
+      "id": "P3915",
+      "name": "杜甫",
+      "dynasty": "唐",
+      "degree": 236,
+      "score": 236,
+      "in_core": true,
+      "dynasty_rank": 2
+    },
+    {
+      "id": "P32540",
+      "name": "李白",
+      "dynasty": "唐",
+      "degree": 216,
+      "score": 233,
+      "in_core": true,
+      "dynasty_rank": 3
+    },
+    {
+      "id": "P10566",
+      "name": "杨万里",
+      "dynasty": "宋",
+      "degree": 176,
+      "score": 232,
+      "in_core": true,
+      "dynasty_rank": 10
+    },
+    {
+      "id": "P551639",
+      "name": "李滉",
+      "dynasty": "朝鲜",
+      "degree": 58,
+      "score": 232,
+      "in_core": true,
+      "dynasty_rank": 1
+    },
+    {
+      "id": "P3105",
+      "name": "程颐",
+      "dynasty": "宋",
+      "degree": 74,
+      "score": 226,
+      "in_core": true,
+      "dynasty_rank": 11
+    },
+    {
+      "id": "P30080",
+      "name": "纪昀",
+      "dynasty": "清",
+      "degree": 109,
+      "score": 207,
+      "in_core": true,
+      "dynasty_rank": 1
+    },
+    {
+      "id": "P15072",
+      "name": "杨简",
+      "dynasty": "宋",
+      "degree": 64,
+      "score": 204,
+      "in_core": true,
+      "dynasty_rank": 12
+    },
+    {
+      "id": "P10749",
+      "name": "叶适",
+      "dynasty": "宋",
+      "degree": 78,
+      "score": 203,
+      "in_core": true,
+      "dynasty_rank": 13
+    },
+    {
+      "id": "P33606",
+      "name": "刘禹锡",
+      "dynasty": "唐",
+      "degree": 196,
+      "score": 198,
+      "in_core": true,
+      "dynasty_rank": 4
+    },
+    {
+      "id": "P1649",
+      "name": "蔡京",
+      "dynasty": "宋",
+      "degree": 188,
+      "score": 196,
+      "in_core": true,
+      "dynasty_rank": 14
+    },
+    {
+      "id": "P3404",
+      "name": "胡瑗",
+      "dynasty": "宋",
+      "degree": 56,
+      "score": 193,
+      "in_core": true,
+      "dynasty_rank": 15
+    },
+    {
+      "id": "P123973",
+      "name": "申时行",
+      "dynasty": "明",
+      "degree": 187,
+      "score": 192,
+      "in_core": true,
+      "dynasty_rank": 2
+    },
+    {
+      "id": "P1488",
+      "name": "司马光",
+      "dynasty": "宋",
+      "degree": 138,
+      "score": 191,
+      "in_core": true,
+      "dynasty_rank": 16
+    },
+    {
+      "id": "P10258",
+      "name": "真德秀",
+      "dynasty": "宋",
+      "degree": 103,
+      "score": 186,
+      "in_core": true,
+      "dynasty_rank": 17
+    }
+  ],
+  "probe": [
+    {
+      "name": "孔子",
+      "found": false
+    },
+    {
+      "name": "孟子",
+      "found": false
+    },
+    {
+      "name": "老子",
+      "found": false
+    },
+    {
+      "name": "庄子",
+      "found": false
+    },
+    {
+      "name": "司马迁",
+      "found": false
+    },
+    {
+      "id": "P30257",
+      "name": "曹操",
+      "dynasty": "东汉",
+      "degree": 2,
+      "score": 2,
+      "in_core": false,
+      "dynasty_rank": null,
+      "found": true,
+      "homonyms": 1
+    },
+    {
+      "id": "P25403",
+      "name": "诸葛亮",
+      "dynasty": "三国蜀",
+      "degree": 1,
+      "score": 3,
+      "in_core": false,
+      "dynasty_rank": null,
+      "found": true,
+      "homonyms": 1
+    },
+    {
+      "name": "刘备",
+      "found": false
+    },
+    {
+      "id": "P25793",
+      "name": "王羲之",
+      "dynasty": "东晋",
+      "degree": 1,
+      "score": 6,
+      "in_core": false,
+      "dynasty_rank": null,
+      "found": true,
+      "homonyms": 1
+    },
+    {
+      "name": "陶渊明",
+      "found": false
+    },
+    {
+      "id": "P32540",
+      "name": "李白",
+      "dynasty": "唐",
+      "degree": 216,
+      "score": 233,
+      "in_core": true,
+      "dynasty_rank": 3,
+      "found": true,
+      "homonyms": 1
+    },
+    {
+      "id": "P3915",
+      "name": "杜甫",
+      "dynasty": "唐",
+      "degree": 236,
+      "score": 236,
+      "in_core": true,
+      "dynasty_rank": 2,
+      "found": true,
+      "homonyms": 1
+    },
+    {
+      "id": "P32227",
+      "name": "白居易",
+      "dynasty": "唐",
+      "degree": 306,
+      "score": 314,
+      "in_core": true,
+      "dynasty_rank": 1,
+      "found": true,
+      "homonyms": 1
+    },
+    {
+      "id": "P3332",
+      "name": "韩愈",
+      "dynasty": "唐",
+      "degree": 117,
+      "score": 131,
+      "in_core": true,
+      "dynasty_rank": 10,
+      "found": true,
+      "homonyms": 1
+    },
+    {
+      "id": "P3605",
+      "name": "柳宗元",
+      "dynasty": "唐",
+      "degree": 73,
+      "score": 75,
+      "in_core": true,
+      "dynasty_rank": 32,
+      "found": true,
+      "homonyms": 1
+    },
+    {
+      "id": "P15610",
+      "name": "魏征",
+      "dynasty": "唐",
+      "degree": 6,
+      "score": 11,
+      "in_core": true,
+      "dynasty_rank": 222,
+      "found": true,
+      "homonyms": 1
+    },
+    {
+      "name": "李世民",
+      "found": false
+    },
+    {
+      "id": "P1384",
+      "name": "欧阳修",
+      "dynasty": "宋",
+      "degree": 215,
+      "score": 259,
+      "in_core": true,
+      "dynasty_rank": 8,
+      "found": true,
+      "homonyms": 1
+    },
+    {
+      "id": "P1762",
+      "name": "王安石",
+      "dynasty": "宋",
+      "degree": 236,
+      "score": 358,
+      "in_core": true,
+      "dynasty_rank": 5,
+      "found": true,
+      "homonyms": 1
+    },
+    {
+      "id": "P1488",
+      "name": "司马光",
+      "dynasty": "宋",
+      "degree": 138,
+      "score": 191,
+      "in_core": true,
+      "dynasty_rank": 16,
+      "found": true,
+      "homonyms": 1
+    },
+    {
+      "id": "P3767",
+      "name": "苏轼",
+      "dynasty": "宋",
+      "degree": 353,
+      "score": 508,
+      "in_core": true,
+      "dynasty_rank": 3,
+      "found": true,
+      "homonyms": 1
+    },
+    {
+      "id": "P1493",
+      "name": "苏辙",
+      "dynasty": "宋",
+      "degree": 47,
+      "score": 73,
+      "in_core": true,
+      "dynasty_rank": 58,
+      "found": true,
+      "homonyms": 1
+    },
+    {
+      "id": "P7111",
+      "name": "黄庭坚",
+      "dynasty": "宋",
+      "degree": 177,
+      "score": 266,
+      "in_core": true,
+      "dynasty_rank": 7,
+      "found": true,
+      "homonyms": 1
+    },
+    {
+      "id": "P3257",
+      "name": "朱熹",
+      "dynasty": "宋",
+      "degree": 868,
+      "score": 2586,
+      "in_core": true,
+      "dynasty_rank": 1,
+      "found": true,
+      "homonyms": 1
+    },
+    {
+      "id": "P3632",
+      "name": "陆九渊",
+      "dynasty": "宋",
+      "degree": 139,
+      "score": 375,
+      "in_core": true,
+      "dynasty_rank": 4,
+      "found": true,
+      "homonyms": 1
+    },
+    {
+      "id": "P8175",
+      "name": "岳飞",
+      "dynasty": "宋",
+      "degree": 64,
+      "score": 67,
+      "in_core": true,
+      "dynasty_rank": 63,
+      "found": true,
+      "homonyms": 1
+    },
+    {
+      "id": "P30359",
+      "name": "辛弃疾",
+      "dynasty": "宋",
+      "degree": 35,
+      "score": 38,
+      "in_core": true,
+      "dynasty_rank": 118,
+      "found": true,
+      "homonyms": 1
+    },
+    {
+      "id": "P3640",
+      "name": "陆游",
+      "dynasty": "宋",
+      "degree": 63,
+      "score": 80,
+      "in_core": true,
+      "dynasty_rank": 49,
+      "found": true,
+      "homonyms": 1
+    },
+    {
+      "id": "P19123",
+      "name": "文天祥",
+      "dynasty": "宋",
+      "degree": 155,
+      "score": 184,
+      "in_core": true,
+      "dynasty_rank": 18,
+      "found": true,
+      "homonyms": 1
+    },
+    {
+      "id": "P30374",
+      "name": "王守仁",
+      "dynasty": "明",
+      "degree": 150,
+      "score": 356,
+      "in_core": true,
+      "dynasty_rank": 1,
+      "found": true,
+      "homonyms": 1
+    },
+    {
+      "name": "王阳明",
+      "found": false
+    },
+    {
+      "id": "P69011",
+      "name": "张居正",
+      "dynasty": "明",
+      "degree": 118,
+      "score": 136,
+      "in_core": true,
+      "dynasty_rank": 13,
+      "found": true,
+      "homonyms": 1
+    },
+    {
+      "id": "P34252",
+      "name": "顾炎武",
+      "dynasty": "清",
+      "degree": 32,
+      "score": 43,
+      "in_core": true,
+      "dynasty_rank": 54,
+      "found": true,
+      "homonyms": 1
+    },
+    {
+      "id": "P30713",
+      "name": "黄宗羲",
+      "dynasty": "清",
+      "degree": 59,
+      "score": 151,
+      "in_core": true,
+      "dynasty_rank": 2,
+      "found": true,
+      "homonyms": 1
+    },
+    {
+      "id": "P65721",
+      "name": "王夫之",
+      "dynasty": "清",
+      "degree": 4,
+      "score": 15,
+      "in_core": false,
+      "dynasty_rank": null,
+      "found": true,
+      "homonyms": 1
+    },
+    {
+      "id": "P54819",
+      "name": "林则徐",
+      "dynasty": "清",
+      "degree": 10,
+      "score": 13,
+      "in_core": false,
+      "dynasty_rank": null,
+      "found": true,
+      "homonyms": 1
+    },
+    {
+      "id": "P34344",
+      "name": "曾国藩",
+      "dynasty": "清",
+      "degree": 29,
+      "score": 67,
+      "in_core": true,
+      "dynasty_rank": 23,
+      "found": true,
+      "homonyms": 1
+    },
+    {
+      "id": "P58961",
+      "name": "李鸿章",
+      "dynasty": "清",
+      "degree": 8,
+      "score": 14,
+      "in_core": false,
+      "dynasty_rank": null,
+      "found": true,
+      "homonyms": 1
+    },
+    {
+      "name": "忽必烈",
+      "found": false
+    },
+    {
+      "id": "P29279",
+      "name": "耶律楚材",
+      "dynasty": "元",
+      "degree": 4,
+      "score": 6,
+      "in_core": false,
+      "dynasty_rank": null,
+      "found": true,
+      "homonyms": 1
+    }
+  ],
+  "formula": "s(p)=d(p)+3*d_teacher(p)+2*has_work+2*has_event"
+}

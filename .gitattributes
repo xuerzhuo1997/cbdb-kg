@@ -1,0 +1,2 @@
+data/*.sqlite3 filter=lfs diff=lfs merge=lfs -text
+data/kg_full/triples.csv filter=lfs diff=lfs merge=lfs -text
